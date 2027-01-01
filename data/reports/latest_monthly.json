@@ -1,9 +1,9 @@
 {
-  "run_id": "run_2026-12-31_monthly_b1dfef94",
-  "scan_date": "2026-12-31",
+  "run_id": "run_2027-01-01_monthly_396f3f96",
+  "scan_date": "2027-01-01",
   "horizon": "monthly",
-  "market_close_time": "2026-12-31T07:45:11.624018",
-  "run_triggered_at": "2026-12-31T07:45:11.624018",
+  "market_close_time": "2027-01-01T07:56:06.711812",
+  "run_triggered_at": "2027-01-01T07:56:06.711812",
   "target_trade_session": "2027-01-04 (Next Regular Session)",
   "top_20": [],
   "shortlist_count": 0,
